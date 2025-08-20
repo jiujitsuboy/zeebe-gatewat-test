@@ -1,0 +1,16 @@
+zeebe:
+  broker:
+    network:
+      host: 127.0.0.1
+      portOffset: 0
+    data:
+      directories: ["data"]
+    cluster:
+      nodeId: 0
+      clusterSize: 1
+      replicationFactor: 1
+      partitionsCount: 1
+  gateway:
+    enable: true
+    network:
+      host: 127.0.0.1

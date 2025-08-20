@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  zeebe-broker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: custom-zeebe-broker
+    ports:
+      - "26500:26500"  # gRPC
+      - "9600:9600"    # Monitoring/metrics
+    restart: unless-stopped
+    environment:
+      # Add any necessary environment variables here
+      # For example:
+      ZEEBE_LOG_LEVEL: debug
+      # JAVA_TOOL_OPTIONS: -Xms512m -Xmx1024m
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9600/actuator/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5

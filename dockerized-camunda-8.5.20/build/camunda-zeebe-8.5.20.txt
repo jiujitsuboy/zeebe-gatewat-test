@@ -1,0 +1,1 @@
+this is the .jar copiled from camunda, this is a fat jar. It is not uploaded to the repo because it is two big

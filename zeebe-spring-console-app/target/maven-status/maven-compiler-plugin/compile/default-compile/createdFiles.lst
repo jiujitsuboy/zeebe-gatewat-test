@@ -1,0 +1,4 @@
+com\example\zeebeconsole\ZeebeConfig.class
+com\example\zeebeconsole\WorkerRegistryService.class
+com\example\zeebeconsole\SystemContextService.class
+com\example\zeebeconsole\ZeebeConsoleApp.class
